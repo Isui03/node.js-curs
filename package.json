@@ -1,0 +1,28 @@
+{
+  "name": "node.js-curs",
+  "version": "1.0.0",
+  "description": "nodos isu",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Isui03/node.js-curs.git"
+  },
+  "keywords": [
+    "curs",
+    "node",
+    "nodejs",
+    "isu-dev"
+  ],
+  "author": "Isui Hernandez",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Isui03/node.js-curs/issues"
+  },
+  "homepage": "https://github.com/Isui03/node.js-curs#readme",
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  }
+}
